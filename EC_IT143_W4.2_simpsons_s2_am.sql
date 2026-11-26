@@ -1,0 +1,2 @@
+-- How many card transactions are in Planet Express?
+-- Each row in Planet Express represents a card transaction. I can count those rows with COUNT_BIG(*).

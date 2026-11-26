@@ -1,0 +1,1 @@
+-- What is the current date and time on the SQL Server?

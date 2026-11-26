@@ -1,0 +1,2 @@
+-- What is the current date and time on the SQL Server?
+-- I can use GETDATE() to get the server time. Then I can store the latest result in a table.

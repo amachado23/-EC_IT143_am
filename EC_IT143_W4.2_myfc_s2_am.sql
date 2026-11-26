@@ -1,0 +1,2 @@
+-- How many player records are in MyFC?
+-- Each row in the player dimension represents a player record. I can count those rows with COUNT_BIG(*).
